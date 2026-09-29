@@ -1,6 +1,6 @@
 Pendahuluan
 
-pelatihan iso 9001 membantu profesional memahami prinsip dan persyaratan Sistem Manajemen Mutu (SMM). ISO 9001:2026 menyediakan kerangka kerja bagi organisasi untuk mengelola mutu, memenuhi persyaratan pelanggan, mengendalikan proses, mengevaluasi kinerja, dan mendukung peningkatan berkelanjutan.
+[pelatihan iso 9001](https://ias-indonesia.org/pelatihan-iso-9001/) membantu profesional memahami prinsip dan persyaratan Sistem Manajemen Mutu (SMM). ISO 9001:2026 menyediakan kerangka kerja bagi organisasi untuk mengelola mutu, memenuhi persyaratan pelanggan, mengendalikan proses, mengevaluasi kinerja, dan mendukung peningkatan berkelanjutan.
 
 Bagi organisasi yang ingin menjaga konsistensi mutu dan efektivitas proses, karyawan yang memahami ISO 9001 dapat membantu penerapan sistem dalam aktivitas sehari-hari.
 
